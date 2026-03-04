@@ -1,32 +1,66 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
+# =========================
+# Build outputs
+# =========================
+build/
+dist/
+bin/
 *.exe
-*.exe~
 *.dll
 *.so
 *.dylib
-
-# Test binary, built with `go test -c`
 *.test
 
-# Code coverage profiles and other test artifacts
+# Go coverage & profiling
 *.out
 coverage.*
-*.coverprofile
-profile.cov
+*.cover
+*.prof
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# =========================
+# Go modules (keep sums!)
+# =========================
+# Do NOT ignore go.sum in apps
+# vendor/   # uncomment only if you vendor deps
 
-# Go workspace file
-go.work
-go.work.sum
+# =========================
+# macOS noise
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
 
-# env file
-.env
+# =========================
+# Linux noise
+# =========================
+*~
+*.swp
+*.swo
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+tmp/
+temp/
+
+# =========================
+# Generated galleries (optional)
+# =========================
+# Uncomment if you don't want committed previews
+# gallery.html
+# _gallery.html
+
+# =========================
+# OS thumbnails / caches
+# =========================
+Thumbs.db
